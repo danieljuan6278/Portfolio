@@ -32,10 +32,10 @@ const ProjectCard = ({ title, description, tags, image, github, demo }: ProjectP
           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
         <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
-          <a href={github} className="p-3 bg-black/60 rounded-full hover:bg-primary transition-colors">
+          <a href={github} className="p-3 bg-black/60 rounded-full hover:bg-white hover:text-black transition-colors">
             <GithubIcon size={20} />
           </a>
-          <a href={demo} className="p-3 bg-black/60 rounded-full hover:bg-primary transition-colors">
+          <a href={demo} className="p-3 bg-black/60 rounded-full hover:bg-white hover:text-black transition-colors">
             <ExternalLink size={20} />
           </a>
         </div>
@@ -43,12 +43,12 @@ const ProjectCard = ({ title, description, tags, image, github, demo }: ProjectP
       <div className="p-6 flex flex-col flex-grow">
         <div className="flex flex-wrap gap-2 mb-4">
           {tags.map(tag => (
-            <span key={tag} className="text-[10px] uppercase tracking-wider font-bold text-primary bg-primary/10 px-2 py-1 rounded">
+            <span key={tag} className="text-[10px] uppercase tracking-wider font-bold text-white bg-white/10 px-2 py-1 rounded">
               {tag}
             </span>
           ))}
         </div>
-        <h3 className="text-xl font-bold mb-2 group-hover:text-primary transition-colors">{title}</h3>
+        <h3 className="text-xl font-bold mb-2 group-hover:text-gray-300 transition-colors">{title}</h3>
         <p className="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
           {description}
         </p>

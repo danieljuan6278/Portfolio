@@ -58,14 +58,14 @@ const Navbar = () => {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium hover:text-primary transition-colors"
+              className="text-sm font-medium hover:text-gray-300 transition-colors"
             >
               {link.name}
             </a>
           ))}
           <div className="flex items-center space-x-4 ml-4">
-            <a href="#" className="hover:text-primary transition-colors"><GithubIcon size={20} /></a>
-            <a href="#" className="hover:text-primary transition-colors"><LinkedinIcon size={20} /></a>
+            <a href="#" className="hover:text-gray-300 transition-colors"><GithubIcon size={20} /></a>
+            <a href="#" className="hover:text-gray-300 transition-colors"><LinkedinIcon size={20} /></a>
           </div>
         </div>
 
@@ -91,7 +91,7 @@ const Navbar = () => {
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsMenuOpen(false)}
-                className="text-lg font-medium hover:text-primary"
+                className="text-lg font-medium hover:text-gray-300"
               >
                 {link.name}
               </a>

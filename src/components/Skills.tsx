@@ -11,17 +11,17 @@ const Skills = () => {
   const skillCategories = [
     {
       title: "Frontend",
-      icon: <Layout className="text-primary" />,
+      icon: <Layout className="text-white" />,
       skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux"]
     },
     {
       title: "Backend",
-      icon: <Server className="text-secondary" />,
+      icon: <Server className="text-gray-300" />,
       skills: ["Node.js", "Express", "Python", "PostgreSQL", "MongoDB", "Redis"]
     },
     {
       title: "DevOps & Tools",
-      icon: <Terminal className="text-accent" />,
+      icon: <Terminal className="text-gray-500" />,
       skills: ["Docker", "AWS", "Git", "CI/CD", "Vercel", "Linux"]
     }
   ];
@@ -40,7 +40,7 @@ const Skills = () => {
               initial={{ opacity: 0, x: idx % 2 === 0 ? -20 : 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="glass p-8 rounded-3xl border border-white/5 hover:border-primary/20 transition-colors group"
+              className="glass p-8 rounded-3xl border border-white/5 hover:border-white/20 transition-colors group"
             >
               <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 {category.icon}
@@ -50,7 +50,7 @@ const Skills = () => {
                 {category.skills.map(skill => (
                   <span 
                     key={skill}
-                    className="px-4 py-2 bg-white/5 rounded-xl text-sm font-medium hover:bg-white/10 hover:text-primary transition-all cursor-default"
+                    className="px-4 py-2 bg-white/5 rounded-xl text-sm font-medium hover:bg-white/10 hover:text-white transition-all cursor-default"
                   >
                     {skill}
                   </span>

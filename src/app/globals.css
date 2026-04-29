@@ -8,9 +8,9 @@
 :root {
   --background: #030303;
   --foreground: #ffffff;
-  --primary: #6366f1;
-  --secondary: #a855f7;
-  --accent: #ec4899;
+  --primary: #ffffff;
+  --secondary: #d4d4d4;
+  --accent: #737373;
 }
 
 @layer base {
@@ -21,7 +21,7 @@
   }
 
   ::selection {
-    background-color: rgba(99, 102, 241, 0.3);
+    background-color: rgba(255, 255, 255, 0.15);
   }
 }
 
@@ -32,7 +32,7 @@
 }
 
 .gradient-text {
-  background: linear-gradient(to right, #6366f1, #a855f7, #ec4899);
+  background: linear-gradient(to right, #ffffff, #d4d4d4, #737373);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -55,7 +55,7 @@
   z-index: -1;
   margin: -1px;
   border-radius: inherit;
-  background: linear-gradient(to right, #6366f1, #a855f7, #ec4899);
+  background: linear-gradient(to right, #ffffff, #d4d4d4, #737373);
 }
 
 @keyframes float {

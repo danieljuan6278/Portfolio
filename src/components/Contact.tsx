@@ -8,7 +8,7 @@ const Contact = () => {
   return (
     <section id="contact" className="py-24 relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-[100px] -mr-48 -mt-48" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-[100px] -mr-48 -mt-48" />
       
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -23,7 +23,7 @@ const Contact = () => {
 
             <div className="space-y-6">
               <div className="flex items-center gap-4 group">
-                <div className="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:bg-primary transition-colors">
+                <div className="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
                   <Mail size={20} />
                 </div>
                 <div>
@@ -32,7 +32,7 @@ const Contact = () => {
                 </div>
               </div>
               <div className="flex items-center gap-4 group">
-                <div className="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:bg-primary transition-colors">
+                <div className="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
                   <MapPin size={20} />
                 </div>
                 <div>
@@ -56,7 +56,7 @@ const Contact = () => {
                   <input 
                     type="text" 
                     placeholder="John Doe"
-                    className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-primary transition-colors"
+                    className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-white transition-colors"
                   />
                 </div>
                 <div className="space-y-2">
@@ -64,7 +64,7 @@ const Contact = () => {
                   <input 
                     type="email" 
                     placeholder="john@example.com"
-                    className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-primary transition-colors"
+                    className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-white transition-colors"
                   />
                 </div>
               </div>
@@ -73,13 +73,13 @@ const Contact = () => {
                 <textarea 
                   placeholder="How can I help you?"
                   rows={4}
-                  className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-primary transition-colors resize-none"
+                  className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-white transition-colors resize-none"
                 />
               </div>
               <motion.button
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full bg-primary text-white py-5 rounded-2xl font-bold flex items-center justify-center gap-2 group shadow-lg shadow-primary/20"
+                className="w-full bg-white text-black py-5 rounded-2xl font-bold flex items-center justify-center gap-2 group shadow-lg shadow-white/10"
               >
                 Send Message
                 <Send size={18} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
